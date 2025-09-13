@@ -1,0 +1,38 @@
+{
+	"namespace": "hud",
+	
+	"hud_content": {
+		"modifications": [
+			{
+				"array_name": "controls",
+				"operation": "insert_front",
+				"value": [
+					{
+						"material_list_touch_toggle@holoprint:material_list.touch_toggle": {}
+					},
+					{
+						"keybinds@holoprint:keybinds.keybinds": {}
+					}
+				]
+			}
+		]
+	},
+	"hud_screen": {
+		"modifications": [
+			{
+				"array_name": "button_mappings",
+				"operation": "remove",
+				"where": {
+					"from_button_id": "button.inventory_left" // these will be added back when the tab key isn't pressed
+				}
+			},
+			{
+				"array_name": "button_mappings",
+				"operation": "remove",
+				"where": {
+					"from_button_id": "button.inventory_right"
+				}
+			}
+		]
+	}
+}

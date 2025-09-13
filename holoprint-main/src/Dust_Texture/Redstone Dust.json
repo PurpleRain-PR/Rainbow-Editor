@@ -1,0 +1,143 @@
+"redstone_dust": [
+	//Ct center 中心位置
+	//Sd side 侧壁位置
+	//Dr direction 水平边缘位置
+	//Jc junction （描述中心）点状
+	//Cn connection （描述中心）直线
+	//Sr shrinked （描述水平边缘）向内收缩0.125px（要与同方块的侧壁相连接，即连接斜上方红石）
+	//Ex extended （描述水平边缘）向外扩张0.125px（要与异方块的侧壁相连接，即连接斜下方红石）
+	//ESWN 东南西北 （描述水平边缘及侧壁）
+	{
+		"name": "Ct_Jc",
+		"if": "",
+		"pos": [5,0.125,5],
+		"size": [6,0,6],
+		"tint": "${Array.redstone_dust_tints[redstone_signal]}","arrays": {"redstone_dust_tints": [ "#4D0000", "#700000", "#7A0000", "#850000", "#8F0000", "#990000", "#A30000", "#AD0000", "#B80000", "#C20000", "#CC0000", "#D60000", "#E00000", "#EB0700", "#F51C00", "#FF3300"]}
+	},
+	{
+		"name": "Ct_Cn_NS",
+		"if": "",
+		"pos": [6,0.125,5],
+		"size": [4,0,6],
+		"tint": "${Array.redstone_dust_tints[redstone_signal]}","arrays": {"redstone_dust_tints": [ "#4D0000", "#700000", "#7A0000", "#850000", "#8F0000", "#990000", "#A30000", "#AD0000", "#B80000", "#C20000", "#CC0000", "#D60000", "#E00000", "#EB0700", "#F51C00", "#FF3300"]}
+	},
+	{
+		"name": "Ct_Cn_EW",
+		"if": "",
+		"pos": [5,0.125,6],
+		"size": [6,0,4],
+		"tint": "${Array.redstone_dust_tints[redstone_signal]}","arrays": {"redstone_dust_tints": [ "#4D0000", "#700000", "#7A0000", "#850000", "#8F0000", "#990000", "#A30000", "#AD0000", "#B80000", "#C20000", "#CC0000", "#D60000", "#E00000", "#EB0700", "#F51C00", "#FF3300"]}
+	},
+	{
+		"name": "Sd_N",
+		"if": "",
+		"pos": [6,0.125,0.125],
+		"size": [4,16,0],
+		"tint": "${Array.redstone_dust_tints[redstone_signal]}","arrays": {"redstone_dust_tints": [ "#4D0000", "#700000", "#7A0000", "#850000", "#8F0000", "#990000", "#A30000", "#AD0000", "#B80000", "#C20000", "#CC0000", "#D60000", "#E00000", "#EB0700", "#F51C00", "#FF3300"]}
+	},
+	{
+		"name": "Sd_S",
+		"if": "",
+		"pos": [6,0.125,15.875],
+		"size": [4,16,0],
+		"tint": "${Array.redstone_dust_tints[redstone_signal]}","arrays": {"redstone_dust_tints": [ "#4D0000", "#700000", "#7A0000", "#850000", "#8F0000", "#990000", "#A30000", "#AD0000", "#B80000", "#C20000", "#CC0000", "#D60000", "#E00000", "#EB0700", "#F51C00", "#FF3300"]}
+	},
+	{
+		"name": "Sd_E",	
+		"if": "",
+		"pos": [15.875,0.125,6],
+		"size": [0,16,4],
+		"tint": "${Array.redstone_dust_tints[redstone_signal]}","arrays": {"redstone_dust_tints": [ "#4D0000", "#700000", "#7A0000", "#850000", "#8F0000", "#990000", "#A30000", "#AD0000", "#B80000", "#C20000", "#CC0000", "#D60000", "#E00000", "#EB0700", "#F51C00", "#FF3300"]}
+	},
+	{
+		"name": "Sd_W",
+		"if": "",
+		"pos": [0.125,0.125,6],
+		"size": [0,16,4],
+		"tint": "${Array.redstone_dust_tints[redstone_signal]}","arrays": {"redstone_dust_tints": [ "#4D0000", "#700000", "#7A0000", "#850000", "#8F0000", "#990000", "#A30000", "#AD0000", "#B80000", "#C20000", "#CC0000", "#D60000", "#E00000", "#EB0700", "#F51C00", "#FF3300"]}
+	},
+	{
+		"name": "Dr_N",
+		"if": "",
+		"pos": [6,0.125,0],
+		"size": [4,0,5],
+		"tint": "${Array.redstone_dust_tints[redstone_signal]}","arrays": {"redstone_dust_tints": [ "#4D0000", "#700000", "#7A0000", "#850000", "#8F0000", "#990000", "#A30000", "#AD0000", "#B80000", "#C20000", "#CC0000", "#D60000", "#E00000", "#EB0700", "#F51C00", "#FF3300"]}
+	},
+	{
+		"name": "Dr_S",
+		"if": "",
+		"pos": [6,0.125,11],
+		"size": [4,0,5],
+		"tint": "${Array.redstone_dust_tints[redstone_signal]}","arrays": {"redstone_dust_tints": [ "#4D0000", "#700000", "#7A0000", "#850000", "#8F0000", "#990000", "#A30000", "#AD0000", "#B80000", "#C20000", "#CC0000", "#D60000", "#E00000", "#EB0700", "#F51C00", "#FF3300"]}
+	},
+	{
+		"name": "Dr_E",	
+		"if": "",
+		"pos": [11,0.125,6],
+		"size": [5,0,4],
+		"tint": "${Array.redstone_dust_tints[redstone_signal]}","arrays": {"redstone_dust_tints": [ "#4D0000", "#700000", "#7A0000", "#850000", "#8F0000", "#990000", "#A30000", "#AD0000", "#B80000", "#C20000", "#CC0000", "#D60000", "#E00000", "#EB0700", "#F51C00", "#FF3300"]}
+	},
+	{
+		"name": "Dr_W",
+		"if": "",
+		"pos": [0,0.125,6],
+		"size": [5,0,4],
+		"tint": "${Array.redstone_dust_tints[redstone_signal]}","arrays": {"redstone_dust_tints": [ "#4D0000", "#700000", "#7A0000", "#850000", "#8F0000", "#990000", "#A30000", "#AD0000", "#B80000", "#C20000", "#CC0000", "#D60000", "#E00000", "#EB0700", "#F51C00", "#FF3300"]}
+	},
+	{
+		"name": "Dr_Sr_N",
+		"if": "",
+		"pos": [6,0.125,0.125],
+		"size": [4,0,4.875],
+		"tint": "${Array.redstone_dust_tints[redstone_signal]}","arrays": {"redstone_dust_tints": [ "#4D0000", "#700000", "#7A0000", "#850000", "#8F0000", "#990000", "#A30000", "#AD0000", "#B80000", "#C20000", "#CC0000", "#D60000", "#E00000", "#EB0700", "#F51C00", "#FF3300"]}
+	},
+	{
+		"name": "Dr_Sr_S",
+		"if": "",
+		"pos": [6,0.125,11],
+		"size": [4,0,4.875],
+		"tint": "${Array.redstone_dust_tints[redstone_signal]}","arrays": {"redstone_dust_tints": [ "#4D0000", "#700000", "#7A0000", "#850000", "#8F0000", "#990000", "#A30000", "#AD0000", "#B80000", "#C20000", "#CC0000", "#D60000", "#E00000", "#EB0700", "#F51C00", "#FF3300"]}
+	},
+	{
+		"name": "Dr_Sr_E",
+		"if": "",
+		"pos": [11,0.125,6],
+		"size": [4.875,0,4],
+		"tint": "${Array.redstone_dust_tints[redstone_signal]}","arrays": {"redstone_dust_tints": [ "#4D0000", "#700000", "#7A0000", "#850000", "#8F0000", "#990000", "#A30000", "#AD0000", "#B80000", "#C20000", "#CC0000", "#D60000", "#E00000", "#EB0700", "#F51C00", "#FF3300"]}
+	},
+	{
+		"name": "Dr_Sr_W",
+		"if": "",
+		"pos": [0.125,0.125,6],
+		"size": [4.875,0,4],
+		"tint": "${Array.redstone_dust_tints[redstone_signal]}","arrays": {"redstone_dust_tints": [ "#4D0000", "#700000", "#7A0000", "#850000", "#8F0000", "#990000", "#A30000", "#AD0000", "#B80000", "#C20000", "#CC0000", "#D60000", "#E00000", "#EB0700", "#F51C00", "#FF3300"]}
+	},
+	{
+		"name": "Dr_Ex_N",
+		"if": "",
+		"pos": [6,0.125,-0.125],
+		"size": [4,0,5.125],
+		"tint": "${Array.redstone_dust_tints[redstone_signal]}","arrays": {"redstone_dust_tints": [ "#4D0000", "#700000", "#7A0000", "#850000", "#8F0000", "#990000", "#A30000", "#AD0000", "#B80000", "#C20000", "#CC0000", "#D60000", "#E00000", "#EB0700", "#F51C00", "#FF3300"]}
+	},
+	{
+		"name": "Dr_Ex_S",
+		"if": "",
+		"pos": [6,0.125,11],
+		"size": [4,0,5.125],
+		"tint": "${Array.redstone_dust_tints[redstone_signal]}","arrays": {"redstone_dust_tints": [ "#4D0000", "#700000", "#7A0000", "#850000", "#8F0000", "#990000", "#A30000", "#AD0000", "#B80000", "#C20000", "#CC0000", "#D60000", "#E00000", "#EB0700", "#F51C00", "#FF3300"]}
+	},
+	{
+		"name": "Dr_Ex_E",
+		"if": "",
+		"pos": [11,0.125,6],
+		"size": [5.125,0,4],
+		"tint": "${Array.redstone_dust_tints[redstone_signal]}","arrays": {"redstone_dust_tints": [ "#4D0000", "#700000", "#7A0000", "#850000", "#8F0000", "#990000", "#A30000", "#AD0000", "#B80000", "#C20000", "#CC0000", "#D60000", "#E00000", "#EB0700", "#F51C00", "#FF3300"]}
+	},
+	{
+		"name": "Dr_Ex_W",
+		"if": "",
+		"pos": [-0.125,0.125,6],
+		"size": [5.125,0,4],
+		"tint": "${Array.redstone_dust_tints[redstone_signal]}","arrays": {"redstone_dust_tints": [ "#4D0000", "#700000", "#7A0000", "#850000", "#8F0000", "#990000", "#A30000", "#AD0000", "#B80000", "#C20000", "#CC0000", "#D60000", "#E00000", "#EB0700", "#F51C00", "#FF3300"]}
+	}
+]
