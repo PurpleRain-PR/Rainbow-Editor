@@ -165,7 +165,14 @@ export async function adjustNBT(nbt) {
 		}
 		if(block.name.indexOf("repeater") != -1){
 			let oppoDir = {"N":"S","S":"N","W":"E","E":"W"};
-			let facing = block.states["minecraft:cardinal_direction"][0].toUpperCase();
+			let facing = block.states["minecraft:cardinal_direction"] || block.states["direction"];
+			console.log("facing",facing);
+			if(typeof facing == "string"){
+				facing = facing[0].toUpperCase();
+			} else {
+				let dirList = "NESW";
+				facing = dirList[facing];
+			}
 			pull ||= dir == facing || dir == oppoDir[facing];
 		}
 		return pull;

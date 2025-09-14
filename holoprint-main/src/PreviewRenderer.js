@@ -222,7 +222,7 @@ export default class PreviewRenderer extends AsyncFactory {
 			this.#guiLocName(this.#optionsGui.add(this.options, "directionalLightHeight", 0.1, 2, 0.01).onChange(() => this.#setDirectionalLightPos()), "preview.options.lightHeight");
 			this.#guiLocName(this.#optionsGui.add(this.options, "showSkybox").onChange(() => this.#initBackground()), "preview.options.showSkybox");
 			this.#guiLocName(this.#optionsGui.add(this.options, "highResolution").onChange(() => this.#setSize()), "preview.options.highRes");
-			this.#guiLocName(this.#optionsGui.add(this, "Convert To Model"), "preview.options.takeScreenshot");
+			this.#guiLocName(this.#optionsGui.add(this, "downloadScreenshot"), "preview.options.takeScreenshot");
 			if (!IN_PRODUCTION) {
 				this.#optionsGui.add(this.options, "debugHelpersVisible").onChange(() => {
 					if (this.options.debugHelpersVisible) {
